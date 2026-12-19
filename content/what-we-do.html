@@ -4,10 +4,16 @@ description: "Cookers, rotary screens, condensers, fans, conveyors, feather pres
 layout: default
 ---
 <section class="page-banner">
-  <div class="container">
-    <p class="eyebrow">What we do</p>
-    <h1>Design, manufacturing and installation of equipment for rendering plants</h1>
-    <p class="lead">Equipment is manufactured at our sister company in Wadeville, Gauteng. Visits are welcomed and can be arranged on request.</p>
+  <div class="container banner-grid">
+    <div>
+      <p class="eyebrow">What we do</p>
+      <h1>Design, manufacturing and installation of equipment for rendering plants</h1>
+      <p class="lead">Equipment is manufactured at our sister company in Wadeville, Gauteng. Visits are welcomed and can be arranged on request.</p>
+    </div>
+    <figure class="sheet">
+      <img src="{=site.url('images/rendicon-cooker-diagram-1200.webp')}" srcset="{=site.url('images/rendicon-cooker-diagram-480.webp')} 480w, {=site.url('images/rendicon-cooker-diagram-800.webp')} 800w, {=site.url('images/rendicon-cooker-diagram-1200.webp')} 1200w" sizes="(min-width: 900px) 40vw, 100vw" alt="Schematic of a cooker line: the cyclone above the cooker shell, the drive unit at one end, and the steam, condensate and product lines running below" width="1200" height="683">
+      <figcaption>Cooker line schematic</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -158,14 +164,20 @@ layout: default
   </div>
 </section>
 
-<section class="section">
+<section class="contact-strip">
   <div class="container">
     <p class="label"><b>03</b> Talk to us</p>
-    <div class="split">
+    <div class="strip-grid">
       <div>
         <h2>Visits to the workshop are welcomed</h2>
-        <p class="measure">Call Danny on <a href="tel:+27824406860">082 440 6860</a> or Dan on <a href="tel:+27725749501">072 574 9501</a>, or email <a href="mailto:info@rendicon.co.za">info@rendicon.co.za</a>.</p>
-        <p><a class="btn btn-primary" href="{=site.url('contact')}">Contact us</a> <a class="btn btn-outline" href="{=site.url('photos')}">Photos of our work</a></p>
+        <ul class="phones">
+          <li><small>Danny</small><a href="tel:+27824406860">082 440 6860</a></li>
+          <li><small>Dan</small><a href="tel:+27725749501">072 574 9501</a></li>
+        </ul>
+      </div>
+      <div>
+        <p>Email <a href="mailto:info@rendicon.co.za">info@rendicon.co.za</a></p>
+        <p class="hero-actions"><a class="btn btn-outline" href="{=site.url('contact')}">Contact us</a> <a class="btn btn-outline" href="{=site.url('photos')}">Photos of our work</a></p>
       </div>
     </div>
   </div>
